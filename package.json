@@ -1,0 +1,16 @@
+{
+  "name": "em-fitness-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EM Fitness Coach (Ella McCarthy) — Women's 1:1 Personal Training at The Peach Hut in Romford, Essex & Online Coaching.",
+  "scripts": {
+    "dev": "node scripts/server.mjs",
+    "start": "node scripts/server.mjs",
+    "build": "node scripts/verify-assets.mjs",
+    "verify": "node scripts/verify-assets.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
