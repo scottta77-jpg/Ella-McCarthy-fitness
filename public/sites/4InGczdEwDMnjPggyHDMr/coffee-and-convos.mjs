@@ -1,40 +1,10 @@
-import{t as e}from"./rolldown-runtime.Dh6celcD.mjs?v=37";import{A as useRef,F as useEffect,L as useState,T as useInsertionEffect,_ as forwardRef,b as useId,c as jsx,l as jsxs,o as initReact}from"./react.C9ZRtJmI.mjs?v=37";import{S as motion,r as LayoutGroup,t as initMotion}from"./motion.UxWvJ-W8.mjs?v=37";import{Dt as withCSS,N as cx,Y as initFramer,_t as isSSR,ht as useVariantState,k as addFonts,pt as useComponentViewport,u as VariantContext}from"./framer.PYZR2Ile.mjs?v=37";
+import{t as e}from"./rolldown-runtime.Dh6celcD.mjs?v=38";import{A as useRef,F as useEffect,L as useState,T as useInsertionEffect,_ as forwardRef,b as useId,c as jsx,l as jsxs,o as initReact}from"./react.C9ZRtJmI.mjs?v=38";import{S as motion,r as LayoutGroup,t as initMotion}from"./motion.UxWvJ-W8.mjs?v=38";import{Dt as withCSS,N as cx,Y as initFramer,_t as isSSR,ht as useVariantState,k as addFonts,pt as useComponentViewport,u as VariantContext}from"./framer.PYZR2Ile.mjs?v=38";
 
 const ARROW_PATH = "M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z";
 const PAGE_TITLE = "Coffee & Convos | EM Fitness Coach";
 const PAGE_DESC = "Discover Coffee & Convos, a community coffee morning started by Ella McCarthy of The Peach Hut for women to connect beyond the gym.";
-const CONTACT_DESKTOP_URL = "https://www.instagram.com/ellouisept/";
-const CONTACT_MOBILE_URL = "https://ig.me/m/ellouisept";
+import { useEnquiryUrl } from "./enquiry-links.mjs?v=38";
 const RECAP_URL = "https://www.instagram.com/ellouisept/reel/DgFwFrxOqXg/";
-
-function getEnquiryUrl() {
-  if (typeof window !== "undefined") {
-    if (window.matchMedia && (window.matchMedia("(max-width: 809.98px)").matches || window.matchMedia("(pointer: coarse) and (hover: none)").matches)) return CONTACT_MOBILE_URL;
-    if (
-      typeof navigator !== "undefined" &&
-      ((navigator.userAgentData && navigator.userAgentData.mobile) ||
-        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1) ||
-        /Android|iPhone|iPad|iPod|IEMobile|Opera Mini|Mobile/i.test(navigator.userAgent || ""))
-    ) {
-      return CONTACT_MOBILE_URL;
-    }
-  }
-  return CONTACT_DESKTOP_URL;
-}
-
-function useEnquiryUrl() {
-  const [url, setUrl] = useState(getEnquiryUrl);
-  useEffect(() => {
-    const update = () => setUrl(getEnquiryUrl());
-    update();
-    const mq = window.matchMedia ? window.matchMedia("(max-width: 809.98px)") : null;
-    if (mq && mq.addEventListener) {
-      mq.addEventListener("change", update);
-      return () => mq.removeEventListener("change", update);
-    }
-  }, []);
-  return url;
-}
 
 function CoralButton({ label, href }) {
   const isDm = typeof href === "string" && href.includes("ig.me/");
@@ -257,11 +227,11 @@ e((() => {
                       jsx("div", {
                         className: "em-cc-hero-media",
                         children: jsx("img", {
-                          src: "/images/coffee-convos-hero.jpg",
+                          src: "/images/coffee-convos-hero.jpg?v=38",
                           srcSet:
-                            "/images/s512/coffee-convos-hero.jpg 410w, /images/s1024/coffee-convos-hero.jpg 819w, /images/coffee-convos-hero.jpg 1200w",
+                            "/images/s512/coffee-convos-hero.jpg?v=38 410w, /images/s1024/coffee-convos-hero.jpg?v=38 819w, /images/coffee-convos-hero.jpg?v=38 1080w",
                           sizes: "(max-width: 809px) 92vw, (max-width: 1199px) 44vw, 540px",
-                          alt: "Ella McCarthy, founder of The Peach Hut and host of Coffee & Convos",
+                          alt: "Ella McCarthy at The Peach Hut holding her EM Fitness Coach coffee mug",
                           className: "em-cc-hero-img",
                         }),
                       }),
