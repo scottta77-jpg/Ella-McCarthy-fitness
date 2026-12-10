@@ -1,4 +1,4 @@
-import { F as useEffect, L as useState } from "./react.C9ZRtJmI.mjs?v=40";
+import { F as useEffect, L as useState } from "./react.C9ZRtJmI.mjs?v=41";
 
 export const DESKTOP_ENQUIRY_URL = "https://www.instagram.com/ellouisept/";
 export const MOBILE_ENQUIRY_URL = "https://ig.me/m/ellouisept";

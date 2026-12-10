@@ -1,9 +1,9 @@
-import{t as e}from"./rolldown-runtime.Dh6celcD.mjs?v=40";import{A as useRef,F as useEffect,L as useState,T as useInsertionEffect,_ as forwardRef,b as useId,c as jsx,l as jsxs,o as initReact}from"./react.C9ZRtJmI.mjs?v=40";import{S as motion,r as LayoutGroup,t as initMotion}from"./motion.UxWvJ-W8.mjs?v=40";import{Dt as withCSS,N as cx,Y as initFramer,_t as isSSR,ht as useVariantState,k as addFonts,pt as useComponentViewport,u as VariantContext}from"./framer.PYZR2Ile.mjs?v=40";
+import{t as e}from"./rolldown-runtime.Dh6celcD.mjs?v=41";import{A as useRef,F as useEffect,L as useState,T as useInsertionEffect,_ as forwardRef,b as useId,c as jsx,l as jsxs,o as initReact}from"./react.C9ZRtJmI.mjs?v=41";import{S as motion,r as LayoutGroup,t as initMotion}from"./motion.UxWvJ-W8.mjs?v=41";import{Dt as withCSS,N as cx,Y as initFramer,_t as isSSR,ht as useVariantState,k as addFonts,pt as useComponentViewport,u as VariantContext}from"./framer.PYZR2Ile.mjs?v=41";
 
 const ARROW_PATH = "M204,64V168a12,12,0,0,1-24,0V93L72.49,200.49a12,12,0,0,1-17-17L163,76H88a12,12,0,0,1,0-24H192A12,12,0,0,1,204,64Z";
 const PAGE_TITLE = "Coffee & Convos | EM Fitness Coach";
 const PAGE_DESC = "Discover Coffee & Convos, a community coffee morning started by Ella McCarthy of The Peach Hut for women to connect beyond the gym.";
-import { useEnquiryUrl } from "./enquiry-links.mjs?v=40";
+import { useEnquiryUrl } from "./enquiry-links.mjs?v=41";
 const RECAP_URL = "https://www.instagram.com/ellouisept/reel/DgFwFrxOqXg/";
 
 function CoralButton({ label, href }) {
@@ -227,9 +227,9 @@ e((() => {
                       jsx("div", {
                         className: "em-cc-hero-media",
                         children: jsx("img", {
-                          src: "/images/coffee-convos-hero.jpg?v=40",
+                          src: "/images/coffee-convos-hero.jpg?v=41",
                           srcSet:
-                            "/images/s512/coffee-convos-hero.jpg?v=40 410w, /images/s1024/coffee-convos-hero.jpg?v=40 819w, /images/coffee-convos-hero.jpg?v=40 1080w",
+                            "/images/s512/coffee-convos-hero.jpg?v=41 410w, /images/s1024/coffee-convos-hero.jpg?v=41 819w, /images/coffee-convos-hero.jpg?v=41 1080w",
                           sizes: "(max-width: 809px) 92vw, (max-width: 1199px) 44vw, 540px",
                           alt: "Ella McCarthy at The Peach Hut holding her EM Fitness Coach coffee mug",
                           className: "em-cc-hero-img",
