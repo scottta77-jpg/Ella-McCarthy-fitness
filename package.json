@@ -8,9 +8,13 @@
     "dev": "node scripts/server.mjs",
     "start": "node scripts/server.mjs",
     "build": "node scripts/verify-assets.mjs",
-    "verify": "node scripts/verify-assets.mjs"
+    "verify": "node scripts/verify-assets.mjs",
+    "generate:og": "node scripts/generate-og-image.mjs"
   },
   "engines": {
     "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "puppeteer": "^26.1.0"
   }
 }
